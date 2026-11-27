@@ -227,3 +227,39 @@ filename      = "session_2026-05-01_1751_sealed-matches.log"
 sha256        = "80fb03c1120ce39ed6d747b755b49f91c4b91f6b9562dbdccfc5ab93a61df1bf"
 size_bytes    = 8130690
 date_captured = "2026-05-01"
+
+[[files]]
+filename      = "session_2026-10-10_0850.log"
+sha256        = "b7916e124b3130b3dbd91087150512fb575638697aa4371fae2aa4b72d4ba5ea"
+size_bytes    = 1829704
+date_captured = "2026-10-10"
+
+[[files]]
+filename      = "session_2026-10-10_0857_premierdraft-fra_brawl-ladder_play-brawl-historic.log"
+sha256        = "5068d00ecf1a4082a51c68b0210b192bb93ce290e3b52fb39bcf6157943889e9"
+size_bytes    = 31624983
+date_captured = "2026-10-10"
+
+[[files]]
+filename      = "session_2026-11-02_2210_cubedraft-powered.log"
+sha256        = "26e00770a38201998be89360319f31f8a303160717eaf3d0ebb2a02499f997f8"
+size_bytes    = 19792280
+date_captured = "2026-11-02"
+
+[[files]]
+filename      = "session_2026-11-08_1815_cubedraft-powered.log"
+sha256        = "06bdca68da8b881d0a5ceea4b1b27d6cefc71c990dccf106582d20c05de41a02"
+size_bytes    = 21057943
+date_captured = "2026-11-08"
+
+[[files]]
+filename      = "session_2026-11-17_2339_picktwodraft-fra_ladder.log"
+sha256        = "6d539454744a1b67563a283b1a6d86e2034163c3bd84610357ca0a87bdccd82c"
+size_bytes    = 20946490
+date_captured = "2026-11-17"
+
+[[files]]
+filename      = "session_2026-11-18_1036_mwm-3sets_ladder.log"
+sha256        = "8581de92287daf241f0e6807196efa639efc8ace7500750843c176cc7a3ac2e9"
+size_bytes    = 23476751
+date_captured = "2026-11-18"
