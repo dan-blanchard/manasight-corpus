@@ -31,8 +31,10 @@ What differs from the original:
   repositories and are not active here, and `sessions.md` is not updated for the
   sessions this fork adds.
 
-Found something identifying in a file? Please open an issue that names the file and
-the kind of data, without pasting the value itself.
+Found something identifying in a file? Please report it privately through
+[Report a vulnerability](https://github.com/dan-blanchard/manasight-corpus/security/advisories/new)
+(the repository's Security tab), naming the file and the kind of data. See
+[SECURITY.md](SECURITY.md).
 
 ## What is this?
 
