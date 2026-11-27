@@ -2,56 +2,56 @@ corpus_tag = "manasight-corpus-v1"
 
 [[files]]
 filename      = "session_2026-02-22_0000_ecl-premier-bg-elves.log"
-sha256        = "eafde00c07476b44235f9f7a08e61586cbe4c7bcc365f33deb3092e7dfea4f14"
-size_bytes    = 31150988
+sha256        = "080524e33f228e05372fc50cf88be80eb4a594664f6f29c1cf7b270750efae4c"
+size_bytes    = 31100091
 date_captured = "2026-02-22"
 
 [[files]]
 filename      = "session_2026-02-22_0000_ecl-premier-uw-merfolk.log"
-sha256        = "1c32399c560369cbe37ec06eb68a4daebc08daea6c3e0458c0ffc3452650f18d"
-size_bytes    = 23690624
+sha256        = "5d318fb1714e18496b344dd8ffbf14e7bd0ed5c31df2c259f774909dd64cb495"
+size_bytes    = 23653373
 date_captured = "2026-02-22"
 
 [[files]]
 filename      = "session_2026-02-23_0000_standard-bo1.log"
-sha256        = "d84300c94c5c447cd884f6c1a2d2a5304eaf70b1c50ad8eb7bd849424468e095"
-size_bytes    = 16104585
+sha256        = "1530943fdfca9677e6835ee6cc614ea94187ef0b13d8ba7d69cb6385e1dc845b"
+size_bytes    = 16085426
 date_captured = "2026-02-23"
 
 [[files]]
 filename      = "session_2026-03-05_0000.log"
-sha256        = "a4f2b15dafb2b635d4442d490c4f0492422e5575658664bf8133f8d1d67d7ad2"
-size_bytes    = 7545942
+sha256        = "0a4c1cf7b7830be9f0a12b8c025c2a6523f47cf1812452e07763e389a171305f"
+size_bytes    = 7537098
 date_captured = "2026-03-05"
 
 [[files]]
 filename      = "session_2026-03-06_0000_pick2-draft-only.log"
-sha256        = "4a29596428832f3e89daa76954a761c737109df931f70ea9ef7fcf75a53c6c7f"
-size_bytes    = 3276589
+sha256        = "0a130ff58c35266f90cde90b1461b43a6dcc1bb93f82559d7b85a20ba4134701"
+size_bytes    = 3273952
 date_captured = "2026-03-06"
 
 [[files]]
 filename      = "session_2026-03-06_0000_pick2-draft-game.log"
-sha256        = "b2b947c96ee15c66b53262dc50b5bce44ecef1e8bb26725f32cb7b4f496007c8"
-size_bytes    = 12031728
+sha256        = "847129c91f2964350e2ad5dc0b61a0a760256e7ce44ad1c557c668eb116cfac2"
+size_bytes    = 12007955
 date_captured = "2026-03-06"
 
 [[files]]
 filename      = "session_2026-03-08_1103_standard-bo1-log-rotated.log"
-sha256        = "ce4e5e729050e7d8a69d0000bef4670d529d8f41c3c9ea38a13f6967ff398e92"
-size_bytes    = 9857419
+sha256        = "ac689288537866c204967455c42b996c06ab192cd3248ac03fe40df4ad37c247"
+size_bytes    = 9845795
 date_captured = "2026-03-08"
 
 [[files]]
 filename      = "session_2026-03-11_1847_quick-draft-selesnya.log"
-sha256        = "73f3f1d57bcdbc5743dd98b716ee9b294869aebea16371aaaa16d153619a9be8"
-size_bytes    = 16409603
+sha256        = "139489d0791ec01f55ec57819ea5f970a9848c58dae81d1919ca69782049176e"
+size_bytes    = 16389709
 date_captured = "2026-03-11"
 
 [[files]]
 filename      = "session_2026-03-11_2124_trad-standard-bo3.log"
-sha256        = "0ea609bb64928a8a17a255675218a254bec03e251d24c91edd6b0e36d99e2065"
-size_bytes    = 11449748
+sha256        = "25914f5a8ae7650d3814a1205ac96c7fa3b2e95091424a74f71119d4fbf57d77"
+size_bytes    = 11435782
 date_captured = "2026-03-11"
 
 [[files]]
@@ -62,168 +62,168 @@ date_captured = "2026-03-15"
 
 [[files]]
 filename      = "session_2026-03-17_1933_standard-bo1-debug.log"
-sha256        = "e6b0bafd70c6145f688797916fae0a7ddef342cded6ccf884f041d350c0b88f9"
-size_bytes    = 12972583
+sha256        = "9e8620b6233265c2686fe8e6d634b0a118adcdb48110a890c3613578debf571e"
+size_bytes    = 12956257
 date_captured = "2026-03-17"
 
 [[files]]
 filename      = "session_2026-03-21_0905_standard-bo3-skeleton.log"
-sha256        = "6937647819cccb97e2c8175a2bd9753ce8780e0a76ae397ba6f7a61c7d51dd50"
-size_bytes    = 8393062
+sha256        = "da2e833d16929ba1e6a63e3bd43c5fda0fb31d0cd0fde32b848224f93261c576"
+size_bytes    = 8382781
 date_captured = "2026-03-21"
 
 [[files]]
 filename      = "session_2026-03-22_1232_debug.log"
-sha256        = "8adbb374652815ce0c70b3f19bbfa1598ae6f68d0e3e014929dd87382330428f"
-size_bytes    = 45991638
+sha256        = "aaf5d2a16ea07523e2bd6989bd200712369326b8f34e6a0ef4461da13538fd88"
+size_bytes    = 45928540
 date_captured = "2026-03-22"
 
 [[files]]
 filename      = "session_2026-03-22_0000_feedback-019d1311.log"
-sha256        = "bcb4978b00ea99b96226dc923ee495dc7e14b81ce6714f9c09e576fc6a284ad4"
-size_bytes    = 10493573
+sha256        = "b0bf0aeb8efa3a37eeb5856962e4c7e2d1d75595c3b5a2f544b028fe5ad3ad3e"
+size_bytes    = 10470760
 date_captured = "2026-03-22"
 
 [[files]]
 filename      = "session_2026-04-05_1509.log"
-sha256        = "73e5cbd31efffd3a17454bc732b52a963e9c1bb507ba99723daed8057fbfca99"
-size_bytes    = 10585543
+sha256        = "628fd33f42754b434e6faf541d563505aad7e330f76303c173ac6393c929e910"
+size_bytes    = 10572628
 date_captured = "2026-04-05"
 
 [[files]]
 filename      = "session_2026-04-05_0000_feedback-019d5e75.log"
-sha256        = "d85a65a808401efb4cd4804419cdfd54a535e6c6c8f9045cd013ae50e67c1e2d"
-size_bytes    = 25865859
+sha256        = "3c89c3b012c4c1268183dfcf5ed79441dbe780082547dc929141271f37e05b64"
+size_bytes    = 25816788
 date_captured = "2026-04-05"
 
 [[files]]
 filename      = "session_2026-04-11_1108.log"
-sha256        = "285f18a064f7050bd6fa5ef9a9511eb5d8afd94b9e7b2683d89f69a15399c941"
-size_bytes    = 15086275
+sha256        = "3f3d480b3ad8891aca97b884426622387268b6655071a677a39c332d5bc6229e"
+size_bytes    = 15068441
 date_captured = "2026-04-11"
 
 [[files]]
 filename      = "session_2026-04-11_1542_adapter-disable.log"
-sha256        = "0561663dd786f61513393f3d341275b3caba74c193fcac0b143a458099ee5668"
-size_bytes    = 14602103
+sha256        = "b349bac159abb248c89fb8ba9d703d6537413d653cd389ab90930254a9d887bb"
+size_bytes    = 14589886
 date_captured = "2026-04-11"
 
 [[files]]
 filename      = "session_2026-04-11_1835_firewall.log"
-sha256        = "819e7b05fbe15c8559fd59e71eb9cb9dab863849975c0340b01bd8f9d608e668"
-size_bytes    = 11876842
+sha256        = "840c894df0ec7a75473be3517a567da875f32dc06a9e3848d39dfeaa2aaed5ab"
+size_bytes    = 11866058
 date_captured = "2026-04-11"
 
 [[files]]
 filename      = "session_2026-04-11_1900_clumsy-directional.log"
-sha256        = "d39ae48e9a9fe96fa3f1dd01760f21aa3e6f142b1abe3be901948148220d25b0"
-size_bytes    = 14737598
+sha256        = "fe4f37c095cc79dfb1cce46f82639d7e951753d97b4f8c5f7b8c93790c30cc69"
+size_bytes    = 14724969
 date_captured = "2026-04-11"
 
 [[files]]
 filename      = "session_2026-04-11_1930_clumsy-outbound-ranked.log"
-sha256        = "5e6d29696f628a1d0e0c973250023191aeecaa19c17ec1eb781b4208ea048307"
-size_bytes    = 6260667
+sha256        = "4a18791cd3a6e424493d5322055fcce33bbaba3a24cd6a763b3d4c018a6049ef"
+size_bytes    = 6255197
 date_captured = "2026-04-11"
 
 [[files]]
 filename      = "session_2026-04-12_0844_edge-cases.log"
-sha256        = "eb98620e8afa651667b34eea85d328adc0b4c3d8973154b9be2391066ea5d409"
-size_bytes    = 12238957
+sha256        = "238115a4b4efd0ad08a7c613f17b48c6fcebbe55af428aff237e824a4cb1d6b7"
+size_bytes    = 12224258
 date_captured = "2026-04-12"
 
 [[files]]
 filename      = "session_2026-04-12_1010_pfctl-bidirectional.log"
-sha256        = "205286548dffca55b6c531ce925e076592e9c9ea57eeddd808f069d7d7e544ee"
-size_bytes    = 12490831
+sha256        = "14925e51131ae264ff31c028f1da05ac7454d3ad4fb6bd04115e13ad1ad9550c"
+size_bytes    = 12479323
 date_captured = "2026-04-12"
 
 [[files]]
 filename      = "session_2026-04-12_1045_pfctl-directional.log"
-sha256        = "cab6f0d4fd181101cc235c2344f0d80f1aed6df757a09fb796e0ec8237525161"
-size_bytes    = 23458713
+sha256        = "80b8a8cb8edf4b2f2eeb7afc7210a66c3e6aac42c478b50dcd0df855aac4b39a"
+size_bytes    = 23435214
 date_captured = "2026-04-12"
 
 [[files]]
 filename      = "session_2026-04-12_1145_wifi-disable.log"
-sha256        = "9f0eae40c52e62e064a55594f75db827074e2149df9df199c22b335621002489"
-size_bytes    = 18154742
+sha256        = "ad6f2a76adf65ea841c73e9cec2c3494b6c61f4eb7b9befb5190c2a27a904af2"
+size_bytes    = 18136313
 date_captured = "2026-04-12"
 
 [[files]]
 filename      = "session_2026-04-12_1240_edge-cases.log"
-sha256        = "d53dad78e2f26df0c7dbd77493b4c261ad534c17169b673c1fdd381863d8b05e"
-size_bytes    = 13903912
+sha256        = "0ba3f229d73c43ca1bc9918296a0ab7ab546761d97a6c479e622f3813d77b7e7"
+size_bytes    = 13893561
 date_captured = "2026-04-12"
 
 [[files]]
 filename      = "session_2026-04-14_1720.log"
-sha256        = "ff6402797c41ec2683b510fec1101ffdd97dfa586af7fb51ef32c51725fe6383"
-size_bytes    = 4126647
+sha256        = "5a961acad2249775f89ae9d7861458779118b75d1692c892c62cdf19330a38a8"
+size_bytes    = 4096859
 date_captured = "2026-04-14"
 
 [[files]]
 filename      = "session_2026-04-25_0841_deck-management-store.log"
-sha256        = "2c27a9ca78079159d2fb94c2058193a64a0804bda2a46551a9084cf43c9abaaf"
-size_bytes    = 3000051
+sha256        = "be0c7b29db263c3ab3dc25f2da307a541ca2fbe121f47bc5e9dd77c34d1f62b3"
+size_bytes    = 2967563
 date_captured = "2026-04-25"
 
 [[files]]
 filename      = "session_2026-04-26_2209.log"
-sha256        = "3d4bcbe3f50f18a0b20b7a3e01a5406a4eecc24bc553d798e5539ecc9dd517b0"
-size_bytes    = 12071107
+sha256        = "cbf3b9dcee33d381623b66cdc7e2d6cb8954b7c1369567bcb1a8260a5616137a"
+size_bytes    = 12011217
 date_captured = "2026-04-26"
 
 [[files]]
 filename      = "session_2026-04-27_2230.log"
-sha256        = "47bf62549bdfba2b7ed7b2e1f0d229ae58e5ac14d3bef3eed89bb96ebb9a1ad4"
-size_bytes    = 12070532
+sha256        = "410172500e48f771e46793014b93a8c7949d7e22935b752d15d5a7b46719f875"
+size_bytes    = 12021881
 date_captured = "2026-04-27"
 
 [[files]]
 filename      = "session_2026-04-29_2128.log"
-sha256        = "a5ca8e090d41cb9a72bb186c49944e41618f0279fdd70792176c6c41904776c8"
-size_bytes    = 8719745
+sha256        = "262bf06149fc1d2a7a3180b60d875f94b5f9406d26ef4ffb1f0cb970fc208b08"
+size_bytes    = 8676888
 date_captured = "2026-04-29"
 
 [[files]]
 filename      = "session_2026-04-29_2201.log"
-sha256        = "e437b4df27581936c6559be9ac71bac1ae12ebdc8cebe1b61d1aa25c9e7e4ebc"
-size_bytes    = 6043797
+sha256        = "99b104256aa2e31f2c528e81eb25c1d59e286a0f67820e74b5808be88cdab8f8"
+size_bytes    = 6005733
 date_captured = "2026-04-29"
 
 [[files]]
 filename      = "session_2026-04-29_2311.log"
-sha256        = "cd5ee9811974c84362807e2c30a6cf580dedfdb8547287a35ed47f792528a68e"
-size_bytes    = 12995334
+sha256        = "63ccc5c059dffccbc6a7eae78f56e5a3424b2369961a1069a716b445ca3c2826"
+size_bytes    = 12937584
 date_captured = "2026-04-29"
 
 [[files]]
 filename      = "session_2026-04-30_0000.log"
-sha256        = "1a480d950152965718d5a94ee87360e45097b60c320e6673170f92f95279c3d2"
-size_bytes    = 6656133
+sha256        = "c4f3ea3c090e7eb6bf2e11ce27c812be5cbddc18c3086580cf7a4e44c45870c1"
+size_bytes    = 6625838
 date_captured = "2026-04-30"
 
 [[files]]
 filename      = "session_2026-04-30_2304.log"
-sha256        = "eaab06f035f0e94418941334a1f1bb97d6a915560ca0aa63456562a3e2b7fe8b"
-size_bytes    = 3132390
+sha256        = "06694bdcf73990104a25c69b0e0cc2cddbc062eaefd052bbcea2a0ef41b7f97d"
+size_bytes    = 3104889
 date_captured = "2026-04-30"
 
 [[files]]
 filename      = "session_2026-05-01_1657_sealed-purchase.log"
-sha256        = "834d5834bc5c76ebe85ade4210cbd0a5bec73acb755461fcb196f288fc0bd717"
-size_bytes    = 2066213
+sha256        = "a86b348ba7d8f337d164e5976f4661d7186d2beae5ea1d4c7371f8ab6cd0be3b"
+size_bytes    = 2044150
 date_captured = "2026-05-01"
 
 [[files]]
 filename      = "session_2026-05-01_1715_sealed-deckbuild.log"
-sha256        = "a6fdef62f83651cc7b424a6f61e5367e0726cba0a39e4b74875fea436c5d2274"
-size_bytes    = 2030941
+sha256        = "56a4df525aa336f6e27709363fba2b0fdd36499dcb52a310fcfba822089067a7"
+size_bytes    = 2008787
 date_captured = "2026-05-01"
 
 [[files]]
 filename      = "session_2026-05-01_1751_sealed-matches.log"
-sha256        = "bd1f178d16755a715b449995378898fc3b621b66cc4aa67a25049aee12c15a37"
-size_bytes    = 8170702
+sha256        = "80fb03c1120ce39ed6d747b755b49f91c4b91f6b9562dbdccfc5ab93a61df1bf"
+size_bytes    = 8130690
 date_captured = "2026-05-01"
