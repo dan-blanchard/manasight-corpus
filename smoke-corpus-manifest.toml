@@ -263,3 +263,9 @@ filename      = "session_2026-11-18_1036_mwm-3sets_ladder.log"
 sha256        = "8581de92287daf241f0e6807196efa639efc8ace7500750843c176cc7a3ac2e9"
 size_bytes    = 23476751
 date_captured = "2026-11-18"
+
+[[files]]
+filename      = "session_2026-11-25_2215_premierdraft-fra.log"
+sha256        = "d7f9792ef8a50fd04f950832ff928649e0c2dde1b4f58efd38df9a4eb8eaa51c"
+size_bytes    = 21725506
+date_captured = "2026-11-25"
