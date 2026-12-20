@@ -269,3 +269,9 @@ filename      = "session_2026-11-25_2215_premierdraft-fra.log"
 sha256        = "d7f9792ef8a50fd04f950832ff928649e0c2dde1b4f58efd38df9a4eb8eaa51c"
 size_bytes    = 21725506
 date_captured = "2026-11-25"
+
+[[files]]
+filename      = "session_2026-12-02_2344.log"
+sha256        = "eba2d284175539a73059b29fde6c2de259ca5c9401b99322e6c3a800ac5ac1f9"
+size_bytes    = 2196437
+date_captured = "2026-12-02"
